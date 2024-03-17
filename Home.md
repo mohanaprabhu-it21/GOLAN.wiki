@@ -33,6 +33,10 @@ browser:/name
 browser:/color
 ![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/11491213-d9fd-4b80-85cc-7caffe08101c)
 
+9) create dockerfile in the same folde  and rum the command docker build -t 73736212it181
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/764a2f6e-ff7d-40ca-86d2-46e5eb96089f)
+
+
 
 
 
