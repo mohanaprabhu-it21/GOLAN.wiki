@@ -22,4 +22,11 @@ Hello,My name is MOHANAPRABHU D and Welcome To 7376212IT181_microservice!
 7) Create a file with a name of "Hello.go" and run the commands "go run ./Hello.go" and "go build"
 ![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/ae3e6bae-d5b5-4ef8-85d6-d6b6f837085a)
 
+8) create main.go file and test the output with browser ot postman by using port "3000"
+postma:
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/c63c4e46-1543-495d-a960-bde6bf06a772)
+browser:
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/2fcad131-d5b1-4cdc-a061-51016aeca0e7)
+
+
 
