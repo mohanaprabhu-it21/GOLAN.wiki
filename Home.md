@@ -45,6 +45,10 @@ browser:/color
 12) push the image-multistage in to docker  and visit the builded images in the docker 
 ![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/87e376b1-0874-4c97-96be-4ac7467cb245)
 
+13)push directory into github
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/51e406da-d048-48f8-b426-3dd2c2ce9c3d)
+
+
 
 
 
