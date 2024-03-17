@@ -17,6 +17,7 @@ Hello,My name is MOHANAPRABHU D and Welcome To 7376212IT181_microservice!
 
 6) Create an account in postman
 ![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/1dfa0290-9c90-40b5-b0e7-ff8d224cd094)
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/54092cb0-ad09-40a8-a354-879eaeb9288f)
 
 7) Create a file with a name of "Hello.go" and run the commands "go run ./Hello.go" and "go build"
 ![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/ae3e6bae-d5b5-4ef8-85d6-d6b6f837085a)
