@@ -9,3 +9,16 @@ Hello,My name is MOHANAPRABHU D and Welcome To 7376212IT181_microservice!
 3) Installed std version of GoLanguage.
 ![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/19c962f1-1ec1-4a44-931c-08a7af25194b)
 
+4) Installed GoLang
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/1c076566-bc91-4a32-9284-8ce136eadfe6)
+
+5) Installed Docker desktop
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/ea723759-8cd2-4148-9e04-1be18b4e136e)
+
+6) Create an account in postman
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/1dfa0290-9c90-40b5-b0e7-ff8d224cd094)
+
+7) Create a file with a name of "Hello.go" and run the commands "go run ./Hello.go" and "go build"
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/ae3e6bae-d5b5-4ef8-85d6-d6b6f837085a)
+
+
