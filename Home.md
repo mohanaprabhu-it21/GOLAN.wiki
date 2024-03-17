@@ -39,6 +39,8 @@ browser:/color
 10) create another dockerfile  and reane old docker fiel to dockerfile-old and run it in multisatge
 ![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/1abc830b-61d5-4143-a713-a21c7bd0fae0)
 
+11) login the docker 
+![image](https://github.com/mohanaprabhu-it21/GOLAN/assets/95203254/3323e27e-8064-4c2b-aae9-fffd1ca71918)
 
 
 
